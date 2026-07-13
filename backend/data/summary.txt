@@ -1,0 +1,6 @@
+I am a master's in data science student with 2 of experience in softwarae engineering. 
+My expertise includes next.js, fast api, software engineering.
+
+Currently, I'm focused on building AI production projects, data science projects and web development projects.
+
+My background includes working at dubizzle as a frontend engineering working with next.js, working with FAST API backend.

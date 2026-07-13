@@ -1,0 +1,26 @@
+{
+    "full_name": "Muhammad Murtaza",
+    "name": "Muhammad",
+    "current_role": "Master's Data Science Student",
+    "location": "Houston, Texas",
+    "email": "muhammad@gmail.com",
+    "linkedin": "linkedin.com/in/muhammad-murtaza-cs",
+    "specialties": [
+      "Data Science",
+      "Web Development",
+      "Project Management"
+    ],
+    "years_experience": 2,
+    "education": [
+      {
+        "degree": "Bachelors in Computer Science",
+        "institution": "Habib University",
+        "year": "2024"
+      },
+      {
+        "degree": "Master's in Data Science",
+        "institution": "University of Houston",
+        "year": "2026"
+      }
+    ]
+  }
